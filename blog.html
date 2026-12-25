@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Sherzodbek's Blog</title>
+  <meta name="description" content="Blog of Sherzodbek Jamolov about learning web development.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog | Sherzodbek's Blog">
+  <meta property="og:description" content="Blog of Sherzodbek Jamolov about learning web development.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- LINKS -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- SITE-HEADER -->
+  <header class="site-header">
+    <div class="site-header__container container">
+      <a class="site-header__logo" href="index.html">Sherzodbek's Blog</a>
+
+      <button class="site-header__button site-header__theme" type="button" aria-label="Dark theme" aria-pressed="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="site-header__button site-header__toggler" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sitenav"></button>
+
+      <!-- SITENAV -->
+      <nav class="sitenav" id="sitenav" aria-label="Main">
+        <ul class="sitenav__list">
+          <li><a class="sitenav__link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="sitenav__link" href="blog.html" aria-current="page">Blog</a></li>
+          <li><a class="sitenav__link" href="aboutMe.html">About me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN-CONTENT -->
+  <main class="main-content" id="main">
+    <div class="container container--narrow">
+      <h1 class="page-title">Blog</h1>
+
+      <!--
+        To add a post, copy this block above the "no posts" message
+        and delete that message once the first post is up.
+
+        <article class="article">
+          <h2>Post title</h2>
+          <p><time datetime="2025-01-31">31 January 2025</time></p>
+          <p>Post text</p>
+        </article>
+      -->
+
+      <p class="page-lead">There are no posts here yet. Until the first one is up, you can find me on
+        <a href="https://www.youtube.com/@SherzodbekJamolov0" target="_blank" rel="noopener">YouTube</a> and
+        <a href="https://t.me/sherzodjamolov" target="_blank" rel="noopener">Telegram</a>.</p>
+    </div>
+  </main>
+
+  <!-- SITE-FOOTER -->
+  <footer class="site-footer">
+    <div class="container">© 2024 SherzodbekJamolov.com</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

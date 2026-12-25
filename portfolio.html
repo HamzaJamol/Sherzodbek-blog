@@ -3,172 +3,166 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sherzodbek's blog</title>
+  <title>Portfolio | Sherzodbek's Blog</title>
+  <meta name="description" content="Websites and page layouts built by Sherzodbek Jamolov.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio | Sherzodbek's Blog">
+  <meta property="og:description" content="Websites and page layouts built by Sherzodbek Jamolov.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
   <!-- LINKS -->
-    <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js"></script>
 </head>
 <body>
-
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- SITE-HEADER -->
   <header class="site-header">
-    <div class="site-header-container container">
-      <a class="site-header-logo-link logo site-header__logo" href="#">Sherzodbek's Blog</a>
+    <div class="site-header__container container">
+      <a class="site-header__logo" href="index.html">Sherzodbek's Blog</a>
 
+      <button class="site-header__button site-header__theme" type="button" aria-label="Dark theme" aria-pressed="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="site-header__button site-header__toggler" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sitenav"></button>
 
       <!-- SITENAV -->
-      <nav class="site-header__sitenav sitenav sitenav--site-header site-header--open">
+      <nav class="sitenav" id="sitenav" aria-label="Main">
         <ul class="sitenav__list">
-          <li class="sitenav__item sitenav__item--active"><a class="sitenav-link" href="portfolio.html">My Portfolio</a>
-          </li>
-          <!-- <li class="sitenav-item"><a class="sitenav-link" href="#">Lessons</a>
-          </li> -->
-          <li class="sitenav__item"><a class="sitenav-link" href="#">Blog</a>
-          </li>
-          <li class="sitenav__item"><a class="sitenav-link" href="#">Talks</a>
-          </li>
-          <li class="sitenav__item"><a class="sitenav-link" href="aboutMe.html">About Me</a>
-          </li>
+          <li><a class="sitenav__link" href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a class="sitenav__link" href="blog.html">Blog</a></li>
+          <li><a class="sitenav__link" href="aboutMe.html">About me</a></li>
         </ul>
       </nav>
-
-      <button class="site-header__toggler" type="button" aria-label="Menu"></button>
     </div>
   </header>
 
   <!-- MAIN-CONTENT -->
-  <div class="container portfolio__container">
-    <section class="portfolio__gather">
-      <ul class="portfolio__list">
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/portfolio-Akademnashr.jpg" alt="Akademnashr project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-akademnashr.netlify.app/" target="_blank">Akademnashr</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+  <main class="main-content" id="main">
+    <div class="container">
+      <h1 class="page-title">Portfolio</h1>
+      <p class="page-lead">Websites and page layouts I have built, with links to the live version and the code.</p>
+      <ul class="projects">
+        <li class="project">
+          <img class="project__img" src="img/project-akademnashr.webp" alt="Screenshot of the Akademnashr project" width="720" height="389" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Akademnashr</h2>
+            <p class="project__text">Landing page for a publisher, presenting a book on the basics of programming in Python.</p>
+            <p class="project__links">
+              <a href="https://shj-akademnashr.netlify.app/" target="_blank" rel="noopener" aria-label="Akademnashr live site">Live site</a>
+            </p>
           </div>
         </li>
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/Ansormed.jpg" alt="Ansormed project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://sher-ansormed.netlify.app/" target="_blank">Ansormed</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-ansormed.webp" alt="Screenshot of the Ansormed project" width="720" height="395" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Ansormed</h2>
+            <p class="project__text">Website for a natural medicine clinic, with its services, medicines and appointment booking. Responsive layout.</p>
+            <p class="project__links">
+              <a href="https://sher-ansormed.netlify.app/" target="_blank" rel="noopener" aria-label="Ansormed live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj_AnsorMed" target="_blank" rel="noopener" aria-label="Ansormed source code">Code</a>
+            </p>
           </div>
         </li>
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/namanganliklar-24.jpg" alt="Akademnashr project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-articles.netlify.app/" target="_blank">Namanganliklar24</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-namanganliklar-24.webp" alt="Screenshot of the Namanganliklar24 project" width="720" height="401" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Namanganliklar24</h2>
+            <p class="project__text">News portal layout with a home page, a news list and a contact page.</p>
+            <p class="project__links">
+              <a href="https://shj-articles.netlify.app/" target="_blank" rel="noopener" aria-label="Namanganliklar24 live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-namanganliklar-24" target="_blank" rel="noopener" aria-label="Namanganliklar24 source code">Code</a>
+            </p>
           </div>
         </li>
-
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/Articles.jpg" alt="Articles project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shjb-articles.netlify.app/" target="_blank">Articles maketi</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-articles.webp" alt="Screenshot of the Articles project" width="720" height="392" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Articles</h2>
+            <p class="project__text">Travel blog layout with a full-height photo and a list of the latest videos.</p>
+            <p class="project__links">
+              <a href="https://shjb-articles.netlify.app/" target="_blank" rel="noopener" aria-label="Articles live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-articles" target="_blank" rel="noopener" aria-label="Articles source code">Code</a>
+            </p>
           </div>
         </li>
-
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/portfolio-applewatch.jpg" alt="Apple watch project" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-apple-watch.netlify.app/" target="_blank">Apple watch</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-apple-watch.webp" alt="Screenshot of the Apple Watch project" width="720" height="387" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Apple Watch</h2>
+            <p class="project__text">Product page layout for the Apple Watch, built with HTML and CSS.</p>
+            <p class="project__links">
+              <a href="https://shj-apple-watch.netlify.app/" target="_blank" rel="noopener" aria-label="Apple Watch live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/apple-watch" target="_blank" rel="noopener" aria-label="Apple Watch source code">Code</a>
+            </p>
           </div>
         </li>
-
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/introform.jpg" alt="Introform project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-intro-form.netlify.app/" target="_blank">Intro form loyxasi</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-intro-form.webp" alt="Screenshot of the Intro form project" width="720" height="457" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Intro form</h2>
+            <p class="project__text">Split-screen sign-up page for a programming course.</p>
+            <p class="project__links">
+              <a href="https://shj-intro-form.netlify.app/" target="_blank" rel="noopener" aria-label="Intro form live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-intro-form" target="_blank" rel="noopener" aria-label="Intro form source code">Code</a>
+            </p>
           </div>
         </li>
-
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/portfolio-coffeeroasters.jpg" alt="CoffeeRoasters project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-coffe-roasters.netlify.app" target="_blank">CoffeeRoasters</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-coffeeroasters.webp" alt="Screenshot of the CoffeeRoasters project" width="720" height="358" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">CoffeeRoasters</h2>
+            <p class="project__text">Responsive site for a coffee subscription, with a home page and an about page.</p>
+            <p class="project__links">
+              <a href="https://shj-coffe-roasters.netlify.app" target="_blank" rel="noopener" aria-label="CoffeeRoasters live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-coffeeroasters" target="_blank" rel="noopener" aria-label="CoffeeRoasters source code">Code</a>
+            </p>
           </div>
         </li>
-
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/portfolio-countries.jpg" alt="Countries project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-countries-site.netlify.app/" target="_blank">Countries Project</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-countries.webp" alt="Screenshot of the Countries project" width="720" height="397" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Countries</h2>
+            <p class="project__text">Country cards with a separate country page and a dark mode switch in JavaScript.</p>
+            <p class="project__links">
+              <a href="https://shj-countries-site.netlify.app/" target="_blank" rel="noopener" aria-label="Countries live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-countries-site" target="_blank" rel="noopener" aria-label="Countries source code">Code</a>
+            </p>
           </div>
         </li>
-
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/portfolio-job-listing.jpg" alt="Joblisting project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-joblisting.netlify.app/" target="_blank">Job listing loyihasi</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-job-listing.webp" alt="Screenshot of the Job listing project" width="720" height="471" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Job listing</h2>
+            <p class="project__text">Job board layout listing developer vacancies with their skills as tags.</p>
+            <p class="project__links">
+              <a href="https://shj-joblisting.netlify.app/" target="_blank" rel="noopener" aria-label="Job listing live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-joblisting" target="_blank" rel="noopener" aria-label="Job listing source code">Code</a>
+            </p>
           </div>
         </li>
-
-        <li class="portfolio__item">
-          <div class="index__portfolio-wrapper">
-            <div class="index__portfolio">
-              <img class="index__portfolio-img" src="img/bookmark-portfolio.jpg" alt="Akademnashr project photo" width="254" height="160">
-            </div>
-            <div class="index__portfolio-info">
-              <h3 class="index__portfolio-name"><a class="index__portfolio-name-link" href="https://shj-bookmark.netlify.app/" target="_blank">Bookmark loyihasi</a></h3>
-              <p class="index__portfolio-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas at voluptates saepe numquam soluta modi tempore optio vero consequuntur consectetur.</p>
-            </div>
+        <li class="project">
+          <img class="project__img" src="img/project-bookmark.webp" alt="Screenshot of the Bookmark project" width="720" height="417" loading="lazy">
+          <div class="project__info">
+            <h2 class="project__name">Bookmark</h2>
+            <p class="project__text">Landing page for a bookmark manager, with feature tabs and an FAQ accordion.</p>
+            <p class="project__links">
+              <a href="https://shj-bookmark.netlify.app/" target="_blank" rel="noopener" aria-label="Bookmark live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-bokmark" target="_blank" rel="noopener" aria-label="Bookmark source code">Code</a>
+            </p>
           </div>
         </li>
       </ul>
-    </section>
-  </div>
+    </div>
+  </main>
 
-  <div class="container">
-    <footer class="site-footer">
-      <div class="site-footer__container container">
-        <div class="footer-row">© 2024 SherzodbekJamolov.com</div>
-      </div>
-    </footer>
-  </div>
+  <!-- SITE-FOOTER -->
+  <footer class="site-footer">
+    <div class="container">© 2024 SherzodbekJamolov.com</div>
+  </footer>
 
+  <script src="js/main.js"></script>
 </body>
 </html>
