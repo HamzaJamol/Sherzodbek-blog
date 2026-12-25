@@ -3,91 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sherzodbek's blog</title>
+  <title>Sherzodbek Jamolov | Software Engineer</title>
+  <meta name="description" content="Personal site of Sherzodbek Jamolov, a software engineer from Andijan, Uzbekistan, living in Riga, Latvia.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sherzodbek Jamolov | Software Engineer">
+  <meta property="og:description" content="Personal site of Sherzodbek Jamolov, a software engineer from Andijan, Uzbekistan, living in Riga, Latvia.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
   <!-- LINKS -->
-    <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js"></script>
 </head>
 <body>
-
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- SITE-HEADER -->
   <header class="site-header">
-    <div class="site-header-container container">
-      <a class="site-header-logo-link logo site-header__logo" href="#">Sherzodbek's Blog</a>
+    <div class="site-header__container container">
+      <a class="site-header__logo" href="index.html">Sherzodbek's Blog</a>
 
+      <button class="site-header__button site-header__theme" type="button" aria-label="Dark theme" aria-pressed="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="site-header__button site-header__toggler" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sitenav"></button>
 
       <!-- SITENAV -->
-      <nav class="site-header__sitenav sitenav sitenav--site-header site-header--open">
+      <nav class="sitenav" id="sitenav" aria-label="Main">
         <ul class="sitenav__list">
-          <li class="sitenav__item sitenav__item--active"><a class="sitenav-link" href="portfolio.html">My Portfolio</a>
-          </li>
-          <!-- <li class="sitenav-item"><a class="sitenav-link" href="#">Lessons</a>
-          </li> -->
-          <li class="sitenav__item"><a class="sitenav-link" href="#">Blog</a>
-          </li>
-          <li class="sitenav__item"><a class="sitenav-link" href="#">Talks</a>
-          </li>
-          <li class="sitenav__item"><a class="sitenav-link" href="aboutMe.html">About Me</a>
-          </li>
+          <li><a class="sitenav__link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="sitenav__link" href="blog.html">Blog</a></li>
+          <li><a class="sitenav__link" href="aboutMe.html">About me</a></li>
         </ul>
       </nav>
-
-      <button class="site-header__toggler" type="button" aria-label="Menu"></button>
     </div>
   </header>
 
-
   <!-- MAIN-CONTENT -->
-  <main class="main-content">
+  <main class="main-content" id="main">
+    <div class="container">
 
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-container container">
-        <div class="hero-heading-wrapper">
-          <img class="hero-img" src="img/sher-photo.JPG" alt="hero photo Sherzod J" width="300" height="400">
-          <div class="hero-heading-info-wrapper">
-            <h1 class="hero-title">Sherzodbek Jamolov</h1>
-            <h3 class="hero-title-deck">Software Engineer</h3>
-            <div class="hero-socials">
-              <ul class="hero-socials-list">
-                <li class="hero-socials-item" ><a class="hero-socials-link" target="_blank" href="https://www.youtube.com/@SherzodbekJamolov0" ><img class="hero-socials-img" src="img/youtube.svg" alt="icon YouTube" width="30" height="30"></a>
-                </li>
-                <li class="hero-socials-item" ><a class="hero-socials-link" target="_blank" href="https://github.com/HamzaJamol" ><img class="hero-socials-img" src="img/github-mark.svg" alt="icon Github" width="30" height="30"></a>
-                </li>
-                <li class="hero-socials-item" ><a class="hero-socials-link" target="_blank" href="https://www.linkedin.com/in/sherzodbek-jamolov-b488342a6/" ><img class="hero-socials-img" src="img/linkedin.svg" alt="icon Linkedin" width="30" height="30"></a>
-                </li>
-                <li class="hero-socials-item" ><a class="hero-socials-link" target="_blank" href="https://t.me/sherzodjamolov" ><img class="hero-socials-img" src="img/icon-telegram.svg" alt="icon Telegram" width="30" height="30"></a>
-                </li>
-                <li class="hero-socials-item" ><a class="hero-socials-link" target="_blank" href="https://www.instagram.com/neversaynever034/" ><img class="hero-socials-img" src="img/icon-instagram.svg" alt="icon instagram" width="30" height="30"></a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-detail">
-          <p class="hero-detail-text">If everything around seems dark, look again, you may be the light "Rumi"</p>
+      <!-- HERO -->
+      <section class="hero">
+        <img class="hero__img" src="img/sher-photo.webp" alt="Sherzodbek Jamolov" width="640" height="811">
+        <div>
+          <h1 class="hero__title">Sherzodbek Jamolov</h1>
+          <p class="hero__role">Software Engineer</p>
+          <ul class="socials">
+            <li><a class="socials__link" href="https://www.youtube.com/@SherzodbekJamolov0" target="_blank" rel="noopener"><img class="socials__img" src="img/youtube.svg" alt="YouTube" width="30" height="30"></a></li>
+            <li><a class="socials__link" href="https://github.com/HamzaJamol" target="_blank" rel="noopener"><img class="socials__img" src="img/github-mark.svg" alt="GitHub" width="30" height="30"></a></li>
+            <li><a class="socials__link" href="https://www.linkedin.com/in/sherzodbek-jamolov-b488342a6/" target="_blank" rel="noopener"><img class="socials__img" src="img/linkedin.svg" alt="LinkedIn" width="30" height="30"></a></li>
+            <li><a class="socials__link" href="https://t.me/sherzodjamolov" target="_blank" rel="noopener"><img class="socials__img" src="img/icon-telegram.svg" alt="Telegram" width="30" height="30"></a></li>
+            <li><a class="socials__link" href="https://www.instagram.com/neversaynever034/" target="_blank" rel="noopener"><img class="socials__img" src="img/icon-instagram.svg" alt="Instagram" width="30" height="30"></a></li>
+          </ul>
+          <blockquote class="hero__quote">
+            If everything around seems dark, look again, you may be the light.
+            <footer>Rumi</footer>
+          </blockquote>
           <div class="button-wrapper">
-            <a class="button button-first" href="">Read Blog</a>
-            <a class="button button-second" href="aboutMe.html">About Me</a>
+            <a class="button button--primary" href="blog.html">Read blog</a>
+            <a class="button" href="aboutMe.html">About me</a>
           </div>
         </div>
-      </div>
+      </section>
 
+      <!-- PROJECTS -->
+      <section>
+        <div class="section-header">
+          <h2 class="section-header__title">Projects</h2>
+          <a href="portfolio.html">All 10 projects</a>
+        </div>
+        <ul class="projects">
+        <li class="project">
+          <img class="project__img" src="img/project-ansormed.webp" alt="Screenshot of the Ansormed project" width="720" height="395" loading="lazy">
+          <div class="project__info">
+            <h3 class="project__name">Ansormed</h3>
+            <p class="project__text">Website for a natural medicine clinic, with its services, medicines and appointment booking. Responsive layout.</p>
+            <p class="project__links">
+              <a href="https://sher-ansormed.netlify.app/" target="_blank" rel="noopener" aria-label="Ansormed live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj_AnsorMed" target="_blank" rel="noopener" aria-label="Ansormed source code">Code</a>
+            </p>
+          </div>
+        </li>
+        <li class="project">
+          <img class="project__img" src="img/project-coffeeroasters.webp" alt="Screenshot of the CoffeeRoasters project" width="720" height="358" loading="lazy">
+          <div class="project__info">
+            <h3 class="project__name">CoffeeRoasters</h3>
+            <p class="project__text">Responsive site for a coffee subscription, with a home page and an about page.</p>
+            <p class="project__links">
+              <a href="https://shj-coffe-roasters.netlify.app" target="_blank" rel="noopener" aria-label="CoffeeRoasters live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-coffeeroasters" target="_blank" rel="noopener" aria-label="CoffeeRoasters source code">Code</a>
+            </p>
+          </div>
+        </li>
+        <li class="project">
+          <img class="project__img" src="img/project-countries.webp" alt="Screenshot of the Countries project" width="720" height="397" loading="lazy">
+          <div class="project__info">
+            <h3 class="project__name">Countries</h3>
+            <p class="project__text">Country cards with a separate country page and a dark mode switch in JavaScript.</p>
+            <p class="project__links">
+              <a href="https://shj-countries-site.netlify.app/" target="_blank" rel="noopener" aria-label="Countries live site">Live site</a>
+              <a href="https://github.com/HamzaJamol/shj-countries-site" target="_blank" rel="noopener" aria-label="Countries source code">Code</a>
+            </p>
+          </div>
+        </li>
+        </ul>
+      </section>
     </div>
+  </main>
 
-  </section>
-</main>
-
-<div class="container">
+  <!-- SITE-FOOTER -->
   <footer class="site-footer">
-    <div class="site-footer__container container">
-      <div class="footer-row">© 2024 SherzodbekJamolov.com</div>
-    </div>
+    <div class="container">© 2024 SherzodbekJamolov.com</div>
   </footer>
-</div>
 
-<script src="js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
